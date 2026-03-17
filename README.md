@@ -1,5 +1,7 @@
 # Auto Codex Code Research in Sleep
 
+> This repository is adapted from [Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep). The current Codex-oriented skills and workflow descriptions were modified in Codex rather than maintained upstream, so treat them as a downstream adaptation: review prompts, defaults, model/provider assumptions, and environment requirements carefully before using them in real runs.
+
 This repository packages a Codex-oriented research-paper workflow that goes beyond draft writing. The focus is a real post-draft lifecycle:
 
 - submission preparation
