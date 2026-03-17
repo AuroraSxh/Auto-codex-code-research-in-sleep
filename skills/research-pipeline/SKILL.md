@@ -45,9 +45,9 @@ Invoke the idea discovery pipeline:
 /idea-discovery "$ARGUMENTS"
 ```
 
-This internally runs: `/research-lit` → `/idea-creator` → `/novelty-check` → `/research-review`
+This internally runs: `/research-lit` → `/idea-creator` → `/novelty-check` → `/research-review-claude`
 
-If the user explicitly wants Claude as reviewer, replace the final Stage 1 critique with `/research-review-claude`.
+In this Codex port, the available external-review path for the final Stage 1 critique is `/research-review-claude`.
 
 **Output:** `IDEA_REPORT.md` with ranked, validated, pilot-tested ideas.
 
@@ -120,23 +120,11 @@ Wait for experiments to complete. Collect results.
 
 Once initial results are in, start the autonomous improvement loop:
 
-```
-/auto-review-loop "$ARGUMENTS — [chosen idea title]"
-```
-
-If the user explicitly wants Claude as reviewer, use:
-
-```
+```text
 /auto-review-loop-claude \"$ARGUMENTS — [chosen idea title]\"
 ```
 
 **What this does (up to 4 rounds):**
-1. Default path: GPT-5.4 xhigh reviews the work (score, weaknesses, minimum fixes)
-2. Codex implements fixes (code changes, new experiments, reframing)
-3. Deploy fixes, collect new results
-4. Re-review → repeat until score ≥ 6/10 or 4 rounds reached
-
-Claude-compatible variant:
 1. Claude externally reviews the work
 2. Codex implements fixes
 3. Deploy fixes, collect new results

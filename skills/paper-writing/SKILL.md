@@ -188,16 +188,9 @@ Shall I proceed with the improvement loop?
 
 ### Phase 5: Auto Improvement Loop
 
-By default, invoke `/auto-paper-improvement-loop` to polish the paper:
-
-```
-/auto-paper-improvement-loop "paper/"
-```
-
-If the user explicitly wants Claude as the external reviewer, replace this phase with the Claude-backed path:
+By default in this Codex port, invoke `/auto-paper-improvement-loop-claude` to polish the paper:
 
 ```text
-Preferred:
 - use `/auto-paper-improvement-loop-claude`
 
 Fallback:
@@ -208,11 +201,6 @@ Fallback:
 
 **What this does (2 rounds):**
 
-**Round 1:** GPT-5.4 xhigh reviews the full paper → identifies CRITICAL/MAJOR/MINOR issues → Codex implements fixes → recompile → save `main_round1.pdf`
-
-**Round 2:** GPT-5.4 xhigh re-reviews with conversation context → identifies remaining issues → Codex implements fixes → recompile → save `main_round2.pdf`
-
-Claude-compatible variant:
 - **Round 1:** Claude externally reviews the full paper → Codex implements fixes → recompile → save `main_round1.pdf`
 - **Round 2:** Claude re-reviews with prior concerns and applied fixes in context → Codex implements fixes → recompile → save `main_round2.pdf`
 
@@ -287,7 +275,7 @@ Claude-compatible variant:
 /idea-discovery "direction"         ← Workflow 1: find ideas
 implement                           ← write code
 /run-experiment                     ← deploy experiments
-/auto-review-loop "paper topic"     ← Workflow 2: iterate research
+/auto-review-loop-claude "paper topic"     ← Workflow 2: iterate research
 /paper-writing "NARRATIVE_REPORT.md"  ← Workflow 3: you are here
                                          submit! 🎉
 
