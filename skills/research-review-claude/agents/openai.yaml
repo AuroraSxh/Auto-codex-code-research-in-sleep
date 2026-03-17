@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Review Claude"
+  short_description: "External Claude review for research drafts"
+  default_prompt: "Use $research-review-claude to review this draft with Claude as the external reviewer."

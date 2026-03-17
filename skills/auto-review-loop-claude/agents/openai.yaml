@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auto Review Loop Claude"
+  short_description: "Multi-round Claude review loop for research drafts"
+  default_prompt: "Use $auto-review-loop-claude to run a multi-round external review loop with Claude on this draft."

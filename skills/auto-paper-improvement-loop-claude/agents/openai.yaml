@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auto Paper Improvement Claude"
+  short_description: "Claude review loop for polishing paper drafts"
+  default_prompt: "Use $auto-paper-improvement-loop-claude to polish this compiled paper with Claude as the external reviewer."
